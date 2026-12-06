@@ -1,0 +1,337 @@
+{
+    "version": 1,
+    "name": "handsinput",
+    "maps": [
+        {
+            "name": "righthand",
+            "id": "0e04caca-332f-430e-a6f2-39a4ad5e4d3a",
+            "actions": [
+                {
+                    "name": "grip",
+                    "type": "Value",
+                    "id": "08a40a1e-29dd-4d32-bdc9-cfa331cf06dd",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "trigger",
+                    "type": "Value",
+                    "id": "0166ecca-6f96-4c98-9300-ea2c25ee62f9",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "indexTouch",
+                    "type": "Value",
+                    "id": "d12d82f1-1399-42fd-a702-1eabcb4c463d",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "thumbTouch",
+                    "type": "Value",
+                    "id": "d5472e5a-164d-4c16-bea9-6edc473aec42",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "bcb68115-c69c-4aee-bead-fbc408c26318",
+                    "path": "<XRController>{RightHand}/{Grip}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "grip",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "d097ca7d-785c-4d13-9f6a-0207b2f00c36",
+                    "path": "<XRController>{RightHand}/{Trigger}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "trigger",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b149e487-7c0d-4279-9402-cc2169c76a7e",
+                    "path": "<XRController>{RightHand}/{TriggerTouch}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "indexTouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "8348227a-d2a9-4060-8e57-1877f75b91cc",
+                    "path": "<XRController>{RightHand}/{PrimaryTouch}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "thumbTouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2e110c0e-6e4b-47c9-bf94-2ea9ffeff4ff",
+                    "path": "<XRController>{RightHand}/{SecondaryTouch}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "thumbTouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "1472fdba-3fa8-4db2-bff2-8fcca526210d",
+                    "path": "<XRController>{RightHand}/{Primary2DAxisTouch}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "thumbTouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "lefthand",
+            "id": "bbb331e6-09a2-4875-8e4f-91d00aaa2114",
+            "actions": [
+                {
+                    "name": "grip",
+                    "type": "Value",
+                    "id": "30e51022-2298-45ca-a935-686fa989089c",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "trigger",
+                    "type": "Value",
+                    "id": "fa93409d-f527-4e3b-95eb-1cedf08f672c",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "indexTouch",
+                    "type": "Value",
+                    "id": "b4e2b34a-4c42-4240-9363-fee135fcaeca",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "thumbTouch",
+                    "type": "Value",
+                    "id": "8fa8e504-c301-437f-ba87-09a714de5aa9",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "8ef350ed-5e75-4f55-a43c-72dcdf6c820f",
+                    "path": "<XRController>{LeftHand}/{Grip}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "grip",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7ed84f8b-a73c-4788-b9e3-a39f5de7341a",
+                    "path": "<XRController>{LeftHand}/{Trigger}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "trigger",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "632224f2-61f4-4edd-a8b1-bdcc4174d889",
+                    "path": "<XRController>{LeftHand}/{TriggerTouch}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "indexTouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "569c29cc-450f-437d-8f83-f378eeac09d2",
+                    "path": "<XRController>{LeftHand}/{PrimaryTouch}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "thumbTouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "ed39e5ff-1a39-46be-a9cd-81d721fc0cb1",
+                    "path": "<XRController>{LeftHand}/{SecondaryTouch}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "thumbTouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e015fd39-3f64-4cd1-a663-60315e5d70af",
+                    "path": "<XRController>{LeftHand}/{Primary2DAxisTouch}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "thumbTouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "dominant",
+            "id": "43e25d2f-c927-44f8-9e7b-0c9ac189d4ef",
+            "actions": [
+                {
+                    "name": "grip",
+                    "type": "Value",
+                    "id": "12743774-5fd2-4702-9fb2-b1c94cc9fb63",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "trigger",
+                    "type": "Value",
+                    "id": "a02b0cd8-031e-467d-9690-d31e82a65a2b",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "indexTouch",
+                    "type": "Value",
+                    "id": "05993dd3-2271-4423-9f3c-21feb979c5dc",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "thumbTouch",
+                    "type": "Value",
+                    "id": "459ea4e4-209d-457f-8e32-3b5372554ed5",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "ec51e6b1-0ffa-44c3-b64f-810301a21666",
+                    "path": "<XRController>{DominantHand}/{Grip}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "grip",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "857058f2-b980-4210-97ee-2da1d4f09577",
+                    "path": "<XRController>{DominantHand}/{Trigger}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "trigger",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "795fb7ba-85b6-43b5-94fd-140272492b29",
+                    "path": "<XRController>{DominantHand}/{TriggerTouch}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "indexTouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2579afa7-dc99-4429-a1b3-5d5170544c3f",
+                    "path": "<XRController>{DominantHand}/{PrimaryTouch}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "thumbTouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "628311cb-8091-43b1-a04b-66cf3ca99bbd",
+                    "path": "<XRController>{DominantHand}/{SecondaryTouch}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "thumbTouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a37fc5d5-13db-44ae-a7e0-d46a22a805e5",
+                    "path": "<XRController>{DominantHand}/{Primary2DAxisTouch}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "thumbTouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
